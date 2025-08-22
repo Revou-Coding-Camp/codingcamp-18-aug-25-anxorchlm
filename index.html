@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List Futuristik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>To-Do List</h1>
+    </header>
+
+    <!-- Form Tambah -->
+    <form id="todoForm">
+      <input type="text" id="taskInput" placeholder="Masukkan tugas..." required>
+      <input type="date" id="dateInput" required>
+      <select id="statusInput">
+        <option value="pending">Pending</option>
+        <option value="in-progress">In Progress</option>
+        <option value="completed">Completed</option>
+      </select>
+      <button type="submit">Tambah</button>
+    </form>
+    <small class="error" id="errorMsg"></small>
+
+    <!-- Filter -->
+    <div class="filters">
+      <input type="text" id="filterInput" placeholder="Cari tugas...">
+    </div>
+
+    <!-- Daftar To-do -->
+    <ul id="todoList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
